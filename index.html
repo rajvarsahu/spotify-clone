@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <div class="logo">
+                <i class="fa-brands fa-spotify"></i>
+                <h2>Spotify</h2>
+            </div>
+
+            <ul>
+                <li><i class="fa-solid fa-house"></i> Home</li>
+                <li><i class="fa-solid fa-magnifying-glass"></i> Search</li>
+                <li><i class="fa-solid fa-book"></i> Your Library</li>
+            </ul>
+
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+
+            <h1>Trending Songs</h1>
+
+            <div class="songs-container">
+
+                <!-- SONG 1 -->
+                <div class="song-card" data-song="1.mp3">
+                    <img src="1.jpg">
+                    <h3>Song 1</h3>
+                </div>
+
+                <!-- SONG 2 -->
+                <div class="song-card" data-song="2.mp3">
+                    <img src="2.jpg">
+                    <h3>Song 2</h3>
+                </div>
+
+                <!-- SONG 3 -->
+                <div class="song-card" data-song="3.mp3">
+                    <img src="3.jpg">
+                    <h3>Song 3</h3>
+                </div>
+
+                <!-- SONG 4 -->
+                <div class="song-card" data-song="4.mp3">
+                    <img src="4.jpg">
+                    <h3>Song 4</h3>
+                </div>
+
+                <!-- SONG 5 -->
+                <div class="song-card" data-song="5.mp3">
+                    <img src="5.jpg">
+                    <h3>Song 5</h3>
+                </div>
+
+                <!-- SONG 6 -->
+                <div class="song-card" data-song="6.mp3">
+                    <img src="6.jpg">
+                    <h3>Song 6</h3>
+                </div>
+
+                <!-- SONG 7 -->
+                <div class="song-card" data-song="7.mp3">
+                    <img src="7.jpg">
+                    <h3>Song 7</h3>
+                </div>
+
+                <!-- SONG 8 -->
+                <div class="song-card" data-song="8.mp3">
+                    <img src="8.jpg">
+                    <h3>Song 8</h3>
+                </div>
+
+                <!-- SONG 9 -->
+                <div class="song-card" data-song="9.mp3">
+                    <img src="9.jpg">
+                    <h3>Song 9</h3>
+                </div>
+
+                <!-- SONG 10 -->
+                <div class="song-card" data-song="10.mp3">
+                    <img src="10.jpg">
+                    <h3>Song 10</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PLAYER -->
+
+    <div class="music-player">
+
+        <div class="song-info">
+            <h3 id="songTitle">No Song Playing</h3>
+            <img src="playing.gif" id="gif">
+        </div>
+
+        <div class="controls">
+
+            <button id="playBtn">
+                <i class="fa-solid fa-play"></i>
+            </button>
+
+        </div>
+
+        <input type="range" id="progressBar" value="0">
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
